@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aquazora - Online Aquarium Store</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #007bff;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        header img {
+            max-width: 100%;
+            height: auto;
+            margin-top: 20px;
+            border-radius: 8px;
+        }
+        nav {
+            background-color: #333;
+            overflow: hidden;
+        }
+        nav a {
+            float: left;
+            display: block;
+            color: white;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+        }
+        nav a:hover {
+            background-color: #ddd;
+            color: black;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .product {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: center;
+            border-radius: 8px;
+        }
+        .product img {
+            max-width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .product h3 {
+            margin: 10px 0;
+        }
+        .product p {
+            color: #666;
+        }
+        .btn {
+            background-color: #28a745;
+            color: white;
+            padding: 10px;
+            border: none;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+        .btn:hover {
+            background-color: #218838;
+        }
+        section {
+            margin-bottom: 40px;
+        }
+        /* Tab styles for slides */
+        .tab {
+            overflow: hidden;
+            border: 1px solid #ccc;
+            background-color: #f1f1f1;
+        }
+        .tab button {
+            background-color: inherit;
+            float: left;
+            border: none;
+            outline: none;
+            cursor: pointer;
+            padding: 14px 16px;
+            transition: 0.3s;
+        }
+        .tab button:hover {
+            background-color: #ddd;
+        }
+        .tab button.active {
+            background-color: #ccc;
+        }
+        .tabcontent {
+            display: none;
+            padding: 6px 12px;
+            border: 1px solid #ccc;
+            border-top: none;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Aquazora</h1>
+        <p>Your Premier Online Store for Live Fishes, Aquarium Accessories, and Aquatic Plants</p>
+        <img src="https://via.placeholder.com/800x400?text=Arowana+Fish" alt="Arowana Fish" style="width: 800px; height: 400px;">
+    </header>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#tabs">Info Slides</a>
+    </nav>
+    <div class="container">
+        <section id="home">
+            <h2>Welcome to Aquazora</h2>
+            <p>Discover a wide variety of live fishes, high-quality aquarium accessories, and beautiful aquatic plants. Shop online and bring the underwater world to your home!</p>
+        </section>
+        
+        <section id="products">
+            <h2>Our Products</h2>
+            
+            <h3>Live Fishes</h3>
+            <div class="products">
+                <div class="product">
+                    <img src="https://via.placeholder.com/300x200?text=Goldfish" alt="Goldfish">
+                    <h3>Goldfish</h3>
+                    <p>₹1,177</p>
+                    <button class="btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="https://via.placeholder.com/300x200?text=Betta+Fish" alt="Betta Fish">
+                    <h3>Betta Fish</h3>
+                    <p>₹928</p>
+                    <button class="btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="https://via.placeholder.com/300x200?text=Tetra" alt="Tetra">
+                    <h3>Tetra</h3>
+                    <p>₹596</p>
+                    <button class="btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="https://via.placeholder.com/300x200?text=Guppy" alt="Guppy">
+                    <h3>Guppy</h3>
+                    <p>₹762</p>
+                    <button class="btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="https://via.placeholder.com/300x200?text=Angelfish" alt="Angelfish">
+                    <h3>Angelfish</h3>
+                    <p>₹1,426</p>
+                    <button class="btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="https://via.placeholder.com/300x200?text=Neon+Tetra" alt="Neon Tetra">
+                    <h3>Neon Tetra</h3>
+                    <p>₹679</p>
+                    <button class="btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="https://via.placeholder.com/300x200?text=Zebrafish" alt="Zebrafish">
+                    <h3>Zebrafish</h3>
+                    <p>₹845</p>
+                    <button class="btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="https://via.placeholder.com/300x200?text=Clownfish" alt="Clownfish">
+                    <h3>Clownfish</h3>
+                    <p>₹1,591</p>
+                    <button class="btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="https://via.placeholder.com/300x200?text=Discus" alt="Discus">
+                    <h3>Discus</h3>
+                    <p>₹2,007</p>
+                    <button class="btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="https://via.placeholder.com/300x200?text=Koi" alt="Koi">
+                    <h3>Koi</h3>
+                    <p>₹2,423</p>
+                    <button class="btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="https://via.placeholder.com/300x200?text=Arowana" alt="Arowana">
+                    <h3>Arowana</h3>
+                    <p>₹2,850</p>
+                    <button class="btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="https://via.placeholder.com/300x200?text=Rainbow+Fish" alt="Rainbow Fish">
+                    <h3>Rainbow Fish</h3>
+                    <p>₹1,050</p>
+                    <button class="btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="https://via.placeholder.com/300x200?text=Platy" alt="Platy">
+                    <h3>Platy</h3>
+                    <p>₹650</p>
+                    <button class="btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="https://via.placeholder.com/300x200?text=Swordtail" alt="Swordtail">
+                    <h3>Swordtail</h3>
+                    <p>₹800</p>
+                    <button class="btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="https://via.placeholder.com/300x200?text=Molly" alt="Molly">
+                    <h3>Molly</h3>
+                    <p>₹700</p>
+                    <button class="btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="https://via.placeholder.com/300x200?text=Danio" alt="Danio">
+                    <h3>Danio</h3>
+                    <p>₹550</p>
+                    <button class="btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="https://via.placeholder.com/300x200?text=Barbs" alt="Barbs">
+                    <h3>Barbs</h3>
+                    <p>₹450</p>
+                    <button class="btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="https://via.placeholder.com/300x200?text=Cichlid" alt="Cichlid">
+                    <h3>Cichlid</h3>
+                    <p>₹1,350</p>
+                    <button class="btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="https://via.placeholder.com/300x200?text=Loach" alt="Loach">
+                    <h3>Loach</h3>
+                    <p>₹950</p>
+                    <button class="btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="https://via.placeholder.com/300x200?text=Shark" alt="Shark">
+                    <h3>Red Tail Shark</h3>
+                    <p>₹1,650</p>
+                    <button class="btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="https://via.placeholder.com/300x200?text=Pufferfish" alt="Pufferfish">
+                    <h3>Pufferfish</h3>
+                    <p>₹2,050</p>
+                    <button class="btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="https://via.placeholder.com/300x200?text=Tang" alt="Tang">
+                    <h3>Yellow Tang</h3>
+                    <p>₹2,350</p>
+                    <button class="btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="https://via.placeholder.com/300x200?text=Triggerfish" alt="Triggerfish">
+                    <h3>Triggerfish</h3>
+                    <p>₹2,650</p>
+                    <button class="btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="https://via.placeholder.com/300x200?text=Wrasses" alt="Wrasses">
+                    <h3>Wrasses</h3>
+                    <p>₹1,150</p>
+                    <button class="btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="https://via.placeholder.com/300x200?text=Dottyback" alt="Dottyback">
+                    <h3>Dottyback</h3>
+                    <p>₹1,250</p>
+                    <button class="btn">Add to Cart</button>
+                </div>
+            </div>
+            
+            <h3>Aquatic Plants</h3>
+            <div class="products">
+                <div class="product">
+                    <img src="https://via.placeholder.com/300x200?text=Anubias" alt="Anubias">
+                    <h3>Anubias Plant</h3>
+                    <p>₹1,094</p>
+                    <button class="btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="https://via.placeholder.com/300x200?text=Java+Fern" alt="Java Fern">
+                    <h3>Java Fern</h3>
+                    <p>₹928</p>
+                    <button class="btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="https://via.placeholder.com/300x200?text=Amazon+Sword" alt="Amazon Sword">
+                    <h3>Amazon Sword</h3>
+                    <p>₹1,257</p>
+                    <button class="btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="https://via.placeholder.com/300x200?text=Hornwort" alt="Hornwort">
+                    <h3>Hornwort</h3>
+                    <p>₹679</p>
+                    <button class="btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="https://via.placeholder.com/300x200?text=Vallisneria" alt="Vallisneria">
+                    <h3>Vallisneria</h3>
+                    <p>₹845</p>
+                    <button class="btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="https://via.placeholder.com/300x200?text=Cryptocoryne" alt="Cryptocoryne">
+                    <h3>Cryptocoryne</h3>
+                    <p>₹1,011</p>
+                    <button class="btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="https://via.placeholder.com/300x200?text=Dwarf+Hairgrass" alt="Dwarf Hairgrass">
+                    <h3>Dwarf Hairgrass</h3>
+                    <p>₹762</p>
+                    <button class="btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="https://via.placeholder.com/300x200?text=Moss+Ball" alt="Moss Ball">
+                    <h3>Moss Ball</h3>
+                    <p>₹596</p>
+                    <button class="btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="https://via.placeholder.com/300x200?text=Egeria" alt="Egeria">
+                    <h3>Egeria</h3>
+                    <p>₹928</p>
+                    <button class="btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="https://via.placeholder.com/300x200?text=Pothos" alt="Pothos">
+                    <h3>Pothos</h3>
+                    <p>₹1,177</p>
+                    <button class="btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="https://via.placeholder.com/300x200?text=Ludwigia" alt="Ludwigia">
+                    <h3>Ludwigia</h3>
+                    <p>₹750</p>
+                    <button class="btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="https://via.placeholder.com/300x200?text=Rotala" alt="Rotala">
+                    <h3>Rotala</h3>
+                    <p>₹700</p>
+                    <button class="btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="https://via.placeholder.com/300x200?text=Hygrophila" alt="Hygrophila">
+                    <h3>Hygrophila</h3>
+                    <p>₹600</p>
+                    <button class="btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="https://via.placeholder.com/300x200?text=Myriophyllum" alt="Myriophyllum">
+                    <h3>Myriophyllum</h3>
+                    <p>₹550</p>
+                    <button class="btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="https://via.placeholder.com/300x200?text=Cabomba" alt="Cabomba">
+                    <h3>Cabomba</h3>
+                    <p>₹650</p>
+                    <button class="btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="https://via.placeholder.com/300x200?text=Elodea" alt="Elodea">
+                    <h3>Elodea</h3>
+                    <p>₹450</p>
+                    <button class="btn">Add to Cart</button>
+                </div>
+                <div class="product
